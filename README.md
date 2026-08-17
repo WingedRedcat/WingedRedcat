@@ -1,4 +1,12 @@
-## Hi there 👋
+## About me
+Hi, I'm Phoenix. Founder, CEO, & Head Developer + Graphics Designer at @NebulynxTechnologies.
+
+I do content creation, play games, & develop software, games, & soon hardware.
+
+I am a full-time college student.
+
+## I currently work on the following
+- Nebulon OS by Nebulynx Technologies
 
 <!--
 **WingedRedcat/WingedRedcat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
